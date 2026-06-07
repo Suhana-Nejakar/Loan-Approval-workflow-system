@@ -1,0 +1,7 @@
+target/
+.idea/
+*.iml
+.DS_Store
+.mysql-data/
+.mysql-data-local/
+.mysql-run/
